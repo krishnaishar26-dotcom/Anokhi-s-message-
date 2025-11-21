@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Chapter I'll Never Forget — For Anokhi</title>
+
+<style>
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(180deg, #fffefc, #f7f3ee);
+  color: #3b3a3a;
+  padding: 40px;
+}
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.7);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+.header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.title {
+  font-size: 32px;
+  letter-spacing: 0.6px;
+  color: #2f4b3a;
+}
+.subtitle {
+  text-align:center;
+  color:#6b6b6b;
+  margin-bottom:20px;
+}
+.message {
+  font-size:18px;
+  line-height:1.7;
+  margin: 24px 10px;
+  white-space:pre-line;
+}
+.footer {
+  text-align:center;
+  margin-top: 24px;
+  color:#7a7a7a;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+  <div class="header">
+    <div class="title">A Chapter I’ll Never Forget</div>
+    <div class="subtitle">For Anokhi — A small note from Balkrishan</div>
+  </div>
+
+  <div class="message">
+“A Chapter I’ll Never Forget”
+
+You walked into my life as just another classmate...
+and somehow became the chapter I never want to end.
+Thank you for being the quiet constant in the loud chaos of school life.
+One day we’ll look back and smile —
+because some people become memories,
+but you became home.
+
+— Balkrishan
+  </div>
+
+  <div style="text-align:center; margin-top:30px;">
+    <p style="font-size:14px; color:#7a7a7a;">
+      This page was created with love and nostalgia.
+    </p>
+  </div>
+</div>
+</body>
+</html>
